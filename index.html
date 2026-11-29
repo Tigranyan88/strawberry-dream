@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#861d35">
+  <meta name="description" content="Клубничная мечта — учебная кондитерская. Торты, капкейки и маленькие десерты для тёплых встреч.">
+  <title>Клубничная мечта — кондитерская</title>
+  <link rel="icon" href="assets/berry.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="products.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 7h14l1 14H4L5 7Z M8 8V6a4 4 0 0 1 8 0v2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.5 4.5a5 5 0 0 0-7 0L12 6l-1.5-1.5a5 5 0 0 0-7 7L12 20l8.5-8.5a5 5 0 0 0 0-7Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  </svg>
+
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Клубничная мечта — на главную"><img src="assets/berry.svg" width="33" height="39" alt=""><span>КЛУБНИЧНАЯ<br>МЕЧТА</span></a>
+    <nav id="navigation" aria-label="Основная навигация">
+      <a href="#catalog">Каталог</a><a href="#about">О нас</a><a href="#delivery">Доставка и оплата</a><a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button account-button" id="account-button" aria-label="Войти в личный кабинет"><svg><use href="#i-user"/></svg><span id="account-label">Войти</span></button>
+      <button class="cart-button" id="cart-button" aria-label="Открыть корзину"><svg><use href="#i-bag"/></svg><span class="cart-word">Корзина</span><span id="cart-count" class="counter">0</span></button>
+      <button class="icon-button menu-button" id="menu-button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span></span> Кондитерская хорошего настроения</p><h1 id="hero-title">Клубничная<br><em>мечта</em></h1><p class="hero-subtitle">Маленький праздник в каждом кусочке</p><p class="hero-description">Воздушный бисквит, нежный крем и спелые ягоды.<br class="desktop"> Печём для ваших больших событий и маленьких<br class="desktop"> «просто захотелось сладкого».</p><a class="button button-pink" href="#catalog">Выбрать десерт</a><p class="hero-note">С любовью к ягодам. И к вам.</p></div>
+      <div class="hero-visual"><div class="hero-caption">наша клубничная классика</div><img class="hero-image" src="assets/hero.png" width="320" height="320" alt="Бисквитный десерт со сливочным кремом и ягодами"><div class="hero-sticker">Сладкие<br><em>моменты</em><span>каждый день</span></div><p class="visual-note">Для встреч, которые хочется продлить</p></div>
+    </section>
+
+    <section id="catalog" class="catalog container" aria-labelledby="catalog-title">
+      <div class="section-heading"><span></span><h2 id="catalog-title">Наши десерты</h2><span></span></div>
+      <p class="section-intro">Один кусочек — и день уже немного лучше.</p>
+      <div class="catalog-tools"><div class="filters" role="group" aria-label="Категория десертов"><button class="filter active" data-category="all" aria-pressed="true">Все десерты</button><button class="filter" data-category="cake" aria-pressed="false">Торты</button><button class="filter" data-category="portion" aria-pressed="false">Порционные</button><button class="filter" data-category="favorite" aria-pressed="false">Избранное</button></div><label class="search"><svg><use href="#i-search"/></svg><input id="search" type="search" placeholder="Найти что-нибудь вкусное" aria-label="Поиск десертов"></label></div>
+      <div id="product-grid" class="product-grid"></div>
+      <p id="catalog-empty" class="empty" hidden>Таких десертов пока нет. Попробуйте другой поиск или категорию.</p>
+      <div class="catalog-footnote"><span>Готовим небольшими партиями</span><span>Торты — по предзаказу за 24 часа</span><span>Натуральные ингредиенты</span></div>
+    </section>
+
+    <section id="about" class="about container" aria-labelledby="about-title"><div class="about-title"><p class="eyebrow">За каждой мечтой — своя история</p><h2 id="about-title">Всё началось<br>с <em>клубники.</em></h2><img src="assets/berry.svg" width="56" height="65" alt=""></div><div class="about-copy"><p>По легенде нашей кондитерской, первый торт появился на маленькой кухне для дня рождения подруги. В нём были ванильный бисквит, сливочный крем и целая корзинка клубники. Гости попросили добавки — а потом и рецепт.</p><p>Так появилась «Клубничная мечта»: место, где сладости становятся поводом собраться. Мы любим понятные вкусы, нежный крем и десерты, которые хочется разделить с близкими.</p><div class="about-values"><div><strong>Вкус без спешки</strong><span>Уделяем внимание каждому десерту</span></div><div><strong>Маленькие радости</strong><span>К чаю, в подарок или просто себе</span></div></div></div></section>
+
+    <section id="delivery" class="delivery container" aria-labelledby="delivery-title"><div class="section-heading"><span></span><h2 id="delivery-title">От нашей кухни — к вашему столу</h2><span></span></div><div class="info-columns"><article><span class="info-icon">♡</span><h3>Доставим бережно</h3><p>По Калининграду — 300 ₽. При заказе от 3 000 ₽ доставка бесплатная. Выберите удобную дату при оформлении: принимаем предзаказы минимум за сутки.</p><p class="small-note">Доставка: с 10:00 до 19:00</p></article><article><span class="info-icon">⌂</span><h3>Можно забрать самим</h3><p>Самовывоз бесплатный. В истории нашей кондитерской мы ждём вас на Клубничной улице, 7, с 10:00 до 20:00 — загляните за десертом для хорошего вечера.</p><p class="small-note">Адрес вымышленный: это учебный магазин</p></article><article><span class="info-icon">₽</span><h3>Оплата при получении</h3><p>Наличные или банковская карта при получении — выберите подходящий вариант в корзине. Итоговая сумма с доставкой видна до подтверждения заказа.</p><p class="small-note">В учебной версии деньги не списываются</p></article></div></section>
+
+    <section class="faq container" aria-labelledby="faq-title"><div><p class="eyebrow">Перед первым кусочком</p><h2 id="faq-title">Частые вопросы</h2></div><div class="faq-items"><details><summary>Как хранить десерты?</summary><p>В холодильнике при +2…+6 °C, в закрытой упаковке. Рекомендуем съесть в течение суток после получения.</p></details><details><summary>Что делать, если есть аллергия?</summary><p>Состав указан в карточке каждого десерта. Десерты содержат молоко, яйца и глютен; на кухне могут использоваться орехи. Укажите пожелания в комментарии к заказу.</p></details><details><summary>Как изменить или отменить заказ?</summary><p>Откройте личный кабинет и найдите заказ. Пока он имеет статус «Новый», его можно отменить и оформить заново с нужными изменениями.</p></details><details><summary>Можно заказать торт к определённой дате?</summary><p>Да. Выберите дату в корзине минимум за сутки. Для индивидуального оформления укажите пожелания в комментарии.</p></details></div></section>
+
+    <section id="contacts" class="contacts"><div class="container contacts-inner"><div><p class="eyebrow">Есть повод для сладкого?</p><h2>Мечта ближе,<br>чем кажется.</h2><a class="button button-light" href="#catalog">Собрать свой заказ</a></div><div class="contact-details"><h3>Будем на связи</h3><p>Калининград, Клубничная улица, 7<br><span>Вымышленный адрес нашей истории</span></p><p>Каждый день · 10:00–20:00</p><a href="mailto:hello@strawberry-dream.example">hello@strawberry-dream.example</a><p class="contact-note">Пример почты для учебного проекта</p><a href="https://yandex.ru/maps/22/kaliningrad/" target="_blank" rel="noopener noreferrer">Калининград на карте</a></div></div></section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#home"><img src="assets/berry.svg" width="27" height="32" alt=""><span>КЛУБНИЧНАЯ МЕЧТА</span></a><p>© <span id="year"></span> · Учебный магазин, вымышленная кондитерская</p><div><button class="text-button" id="privacy-button">О данных</button><button class="text-button" id="admin-entry">Администратору</button></div></footer>
+  <p class="demo-note container">Демонстрационная версия: аккаунты, каталог и заказы сохраняются только в этом браузере. Заказы не передаются в настоящую кондитерскую.</p>
+
+  <dialog id="cart-dialog" class="sheet" aria-labelledby="cart-title"><div class="dialog-heading"><div><p class="eyebrow">Для вашего сладкого момента</p><h2 id="cart-title">Ваша корзина</h2></div><button class="icon-button" data-close aria-label="Закрыть корзину"><svg><use href="#i-close"/></svg></button></div><div id="cart-content"></div></dialog>
+  <dialog id="account-dialog" aria-labelledby="account-title"><div class="dialog-heading"><h2 id="account-title">Личный кабинет</h2><button class="icon-button" data-close aria-label="Закрыть личный кабинет"><svg><use href="#i-close"/></svg></button></div><div id="account-content"></div></dialog>
+  <dialog id="product-dialog" aria-labelledby="product-title"><div class="dialog-heading"><p class="eyebrow">Знакомимся поближе</p><button class="icon-button" data-close aria-label="Закрыть описание"><svg><use href="#i-close"/></svg></button></div><div id="product-content"></div></dialog>
+  <dialog id="admin-dialog" class="admin-dialog" aria-labelledby="admin-title"><div class="dialog-heading"><div><p class="eyebrow">Учебная панель управления</p><h2 id="admin-title">Кабинет администратора</h2></div><button class="icon-button" data-close aria-label="Закрыть панель администратора"><svg><use href="#i-close"/></svg></button></div><div id="admin-content"></div></dialog>
+  <dialog id="privacy-dialog" aria-labelledby="privacy-title"><div class="dialog-heading"><h2 id="privacy-title">О данных проекта</h2><button class="icon-button" data-close aria-label="Закрыть информацию"><svg><use href="#i-close"/></svg></button></div><p>Это учебный магазин. Для проверки используйте вымышленные имя, почту, телефон и адрес. Не вводите пароль от настоящих аккаунтов.</p><p>Данные хранятся в localStorage текущего браузера. Очистка данных сайта удалит аккаунты, заказы, загруженные фотографии и изменения каталога. Админка демонстрационная и не является защитой для реального магазина.</p><button class="button" id="clear-demo-data">Удалить мои данные и изменения сайта</button></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
