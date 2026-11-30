@@ -80,3 +80,7 @@ dialog{border:1px solid #e8c9d0;border-radius:22px;box-shadow:var(--shadow);back
   from { opacity: 0; }
   to { opacity: 1; }
 }
+
+/* Рамки рисуются стилями: сами фотографии остаются чёткими и без обводки. */
+.hero-image { border: 14px solid var(--pink); aspect-ratio: 1; object-fit: cover; }
+.product-photo { border: 8px solid var(--wine); }
