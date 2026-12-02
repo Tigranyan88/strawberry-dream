@@ -24,7 +24,7 @@ function openExternal(address) {
 function createWindow() {
   window = new BrowserWindow({
     title: 'Клубничная мечта', width: 1250, height: 850, minWidth: 390, minHeight: 600,
-    backgroundColor: '#fff8f8', icon: path.join(__dirname, 'berry.png'),
+    backgroundColor: '#fffafb', icon: path.join(__dirname, 'berry.png'),
     autoHideMenuBar: true,
     webPreferences: { nodeIntegration: false, contextIsolation: true, sandbox: true }
   });

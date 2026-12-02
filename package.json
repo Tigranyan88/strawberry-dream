@@ -1,6 +1,6 @@
 {
   "name": "strawberry-dream-desktop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Локальное приложение учебной кондитерской «Клубничная мечта»",
   "productName": "StrawberryDream",
@@ -51,7 +51,7 @@
     },
     "portable": {
       "requestExecutionLevel": "user",
-      "unpackDirName": "StrawberryDream-1.0.0",
+      "unpackDirName": "StrawberryDream-1.0.1",
       "splashImage": null
     },
     "linux": {

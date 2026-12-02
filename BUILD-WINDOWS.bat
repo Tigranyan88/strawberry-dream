@@ -15,7 +15,7 @@ call npm run check
 if errorlevel 1 goto failed
 call npm run build:win
 if errorlevel 1 goto failed
-echo Готово: release\StrawberryDream-1.0.0-Windows.exe
+echo Готово: release\StrawberryDream-1.0.1-Windows.exe
 explorer release
 popd
 exit /b 0

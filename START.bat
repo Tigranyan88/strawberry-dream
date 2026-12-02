@@ -5,7 +5,7 @@ pushd "%~dp0"
 where npm >nul 2>&1
 if errorlevel 1 (
   echo Для запуска исходников установите Node.js LTS с https://nodejs.org/
-  echo Для готового приложения Node.js не нужен: откройте StrawberryDream-1.0.0-Windows.exe.
+  echo Для готового приложения Node.js не нужен: откройте StrawberryDream-1.0.1-Windows.exe.
   pause
   popd
   exit /b 1
